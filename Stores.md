@@ -22,6 +22,11 @@ You can obtain an immutable list of all entities in a store using `getAll()`, or
 
 
 ### Database Stores 
-Database stores map directly to a database table. This mapping is provided by a `DatabaseInterface` or **DBI**.
-Internally, they hold a HashMap for fast access of entities by their primary key.
+Database stores map directly to a database table. This mapping is provided by a `DatabaseInterface` or **DBI**. 
+Internally, they hold a HashMap for fast access of entities by their primary key. 
+DatabaseStores cache an instance of all entities in a table. This is a tradeoff between memory usage and speed - calling `get()` **requires no database calls**. 
+
+
+Calling `populate()` after store creation will load all entities from the database table. 
+
  
