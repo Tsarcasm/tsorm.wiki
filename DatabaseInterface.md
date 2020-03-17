@@ -2,6 +2,8 @@
 
 A database interface is where database queries are implemented and executed. Tsorm is designed to provide an abstract wrapper to hide boilerplate, but at some point you have to write queries. DatabaseInterfaces are where that happens. 
 
+You should create a concrete DatabaseInterface for every entity class you create.
+
 This wiki will focus on a MySQL database example and the `JavaSqlDBI` class, but any query language supporting [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations is supported. 
 
 
