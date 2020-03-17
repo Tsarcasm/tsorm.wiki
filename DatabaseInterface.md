@@ -16,3 +16,6 @@ Note that delete functionality is optional, but this must be by design.
 Database Interfaces may also provide an implementation for `refreshRelations(entity)`. This enables one-to-many relation collections to be updated. 
 
 
+### JavaSqlDBI
+
+This class provides a wrapper around `DatabaseInterface` by caching a `DataSource` and a `getConnection` method. Subclass this if you want to write your own DatabaseInterfaces using SQL.
